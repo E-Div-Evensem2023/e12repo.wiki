@@ -1,3 +1,5 @@
+**NEED STATEMENT**:
+  A Belagavi mall has a games zones center which needs a machine to be used by people for entertainment.
 |SINO|Questions|Answers|Objective/constraint/Function|
 |-----|--------|--------|-----------------------------|
 |1|Whether you want automatic or semiautomatic machine?|Semiautomatic|Objective|
