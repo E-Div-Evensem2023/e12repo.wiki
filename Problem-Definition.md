@@ -40,6 +40,7 @@
 **problem defenition version 1.1 :**
 
 design a semi-automatic game machine, which should be portable, battery dependable and user-friendly. machine should made up of acrylic sheet.
+
 **1.4 Identify constraints**
 |SINO|Constraints|
 |----|----------|
