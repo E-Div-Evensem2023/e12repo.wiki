@@ -51,7 +51,8 @@ design a semi-automatic game machine, which should be portable, battery dependab
 
 **problem definition version 1.2 :**
 
-design a semi-automatic game machine,which should be able to give entertainment. it should have volume of 1.5*1.5 feet and weight must be less than 5 kg.it should be built within cost of 3500 and durable of 10 years. only one player can play upto hitting the character.
+design a semi-automatic game machine,which should be user friendly,portable and battery dependable. it should have volume of 1.5*1.5 feet and weight must be less than 5 kg.it should be built within cost of 3500RS and durable of 10 years. only one player can play upto hitting the character.
+
 **1.5 Establish functions:**
 |SINO|Functions|
 |----|---------|
@@ -59,3 +60,6 @@ design a semi-automatic game machine,which should be able to give entertainment.
 |02|there is no time limit|
 |03|only one player can play|
 |04|score display with reference of obstacles|
+
+**problem definition version 1.3:**
+design a semi-automatic game machine,which should be user friendly,portable and battery dependable.it should have volume of 1.5*1.5 feet and weight must be less than 5 kg.it should be built within a cost of 3500 RS and durable of 10 years.only one player can play with the machine upto game over indication.game becomes over after hitting the character.there is no time limit for the game.the scores will be display with reference of obstacles.
