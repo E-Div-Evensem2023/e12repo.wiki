@@ -1,1 +1,3 @@
-Welcome to the e12repo wiki!
+****************GAME MACHINE****************
+
+           ********SMASH THE MOLE********
