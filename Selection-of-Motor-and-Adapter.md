@@ -3,19 +3,19 @@
 
 # Mass of the play area part:
 
-length=18inch
+length = 18inch
 
-breadth=12inch
+breadth = 12inch
 
-height=6inch
+height = 6inch
 
 volume :length * breadth * height
 
         18 inch * 12 inch * 6 inch
 
-     volume =1296 inch^3
+        volume =1296 inch^3
 
-     volume=3291.84m^3
+        volume=3291.84 cm^3
 
 Mass=Density*volume
 
@@ -25,21 +25,21 @@ Mass=Density*volume
 
 # Mass of the display part:
 
-length=6inch
+length = 6inch
 
-breadth=2inch
+breadth = 2inch
 
-height=6inch
+height = 6inch
 
-volume=length * breadth * height
+volume = length * breadth * height
 
-      = 6 inch * 2 inch * 6 inch
+       = 6 inch * 2 inch * 6 inch
 
-volume=72 inch^3
+volume = 72 inch^3
 
-volume=182.88 m^3
+volume = 182.88 cm^3
 
-Mass=Density*Volume
+Mass = Density*Volume
 
     = 1.19*182.88
 
@@ -62,4 +62,12 @@ coefficient of friction of acrylic sheet is 0.4
 Force = 0.4 * 4.13
 
 Force=1.652Kg
+
+# Torque calculation:
+
+Torque = Force * Perpendicular distance * Factor of safety
+
+       = 1.652 * 7.62 * 1.5
+
+Torque = 18.88
 
