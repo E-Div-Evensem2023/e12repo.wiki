@@ -4,8 +4,6 @@
 |Si no|Components|Quantity|Image|
 |-----|-----------|-------|-----|
 |1|Arduino mega 2560|2|
-
-
 |2|Servo motor|5|
 |3|LED Display|2|
 |4|Buttons|9|
