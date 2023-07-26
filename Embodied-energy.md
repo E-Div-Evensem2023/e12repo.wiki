@@ -1,9 +1,9 @@
-|consumables|lenght(inch)|width(inch)|thickness(inch)|volume(inch^3)|qty|weight (kg)|total weight|unit embodied energy|total embodied energy|
+|consumables|lenght(m)|width(m)|thickness(m)|volume(inch^3)|qty|weight (kg)|total weight(kg)|unit embodied energy(mj/kg)|total embodied energy(MJ)|
 |-----|------|------|--------|-----|----|-----------|--------|------------|-----------|
-|acrylic sheet|12|8|0.04|
-|foam sheet1|
-|foam sheet2|
-|Lclamp|
+|acrylic sheet|0.30|0.20|0.04||2|
+|foam sheet1|0.30|0.40|0.04||2|
+|foam sheet2|0.20|0.30|0.04||2|
+|L clamp|--|
 |linkages|
 |nuts and bolts|
  
